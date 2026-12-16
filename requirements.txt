@@ -1,0 +1,7 @@
+streamlit>=1.40
+ultralytics>=8.3
+pandas
+altair
+Pillow
+pyyaml
+roboflow
